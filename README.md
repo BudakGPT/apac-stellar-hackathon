@@ -37,7 +37,7 @@ gantt
 | :--- | :--- |
 | Registration | https://www.risein.com/programs/apac-stellar-hackathon |
 
-<div align="right"><sub>Last updated 2027-01-01</sub></div>
+<div align="right"><sub>Last updated 2027-01-02</sub></div>
 
 <!-- AUTO:END -->
 
